@@ -69,7 +69,7 @@ jobs:
         if: ${{ hashFiles('data-out/index.json') != '' }}
         run: node scripts/data-branch.mjs publish
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }} 
 
       - name: Έλεγχος αποτελέσματος
         if: ${{ steps.refresh.outcome == 'failure' }}
